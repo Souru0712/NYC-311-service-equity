@@ -1,3 +1,11 @@
+# Video Demo
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=LVyPK4nCmE4" target="_blank">
+    <img src="https://img.youtube.com/vi/LVyPK4nCmE4/maxresdefault.jpg" alt="Watch the video" width="600" />
+  </a>
+  <p><em>Project Streamlit Dashboard</em></p>
+</div>
+
 # NYC 311 Service Equity
 
 > **If you live in Brownsville vs the Upper East Side, does the city respond to your 311 calls at the same speed?**
